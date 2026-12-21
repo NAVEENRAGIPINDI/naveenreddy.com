@@ -9,8 +9,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <meta property="og:title" content="Naveen Ragipindi | NetSuite Consulting" />
+  <meta property="og:description" content="Finance, operations, ERP configuration and integrations." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f8f6f0" />
+  <link rel="stylesheet" href="executive.css" />
 </head>
 <body>
+  <a class="skip-link" href="#hero">Skip to content</a>
 
   <!-- BACK TO TOP -->
   <a href="#" class="back-top" id="backTop" aria-label="Back to top">↑</a>
@@ -27,9 +33,11 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#integrations">Integrations</a></li>
         <li><a href="#certs">Certs</a></li>
+        <li><a href="#processes">Processes</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <a href="#contact" class="btn-primary nav-cta">Let's Talk →</a>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">Dark mode</button>
       <button class="nav-hamburger" id="navToggle" aria-label="Toggle menu">
         <span></span><span></span><span></span>
       </button>
@@ -41,6 +49,7 @@
       <a href="#experience" class="mob-link">Experience</a>
       <a href="#integrations" class="mob-link">Integrations</a>
       <a href="#certs" class="mob-link">Certs</a>
+      <a href="#processes" class="mob-link">Processes</a>
       <a href="#contact" class="mob-link">Contact</a>
     </div>
   </header>
@@ -49,6 +58,7 @@
   <section class="hero" id="hero">
     <div class="hero-available">Available for new opportunities</div>
 
+    <p class="executive-kicker">ERP CONSULTING / FINANCE / OPERATIONS</p>
     <h1 class="hero-name">Naveen Ragipindi</h1>
     <p class="hero-role">NetSuite Functional Consultant &amp; Administrator</p>
     <p class="hero-desc">
@@ -79,7 +89,8 @@
 
     <div class="hero-actions">
       <a href="#contact" class="btn-primary">Start a Project →</a>
-      <a href="#netsuite" class="btn-ghost">View NetSuite Depth</a>
+      <a href="#netsuite" class="btn-ghost">Explore expertise</a>
+      <a href="Naveen_Ragipindi_Resume_Updated.pdf" class="btn-ghost" download>Download résumé ↓</a>
     </div>
 
     <!-- floating badge card -->
@@ -490,7 +501,26 @@
   </section>
 
   <!-- ─── CONTACT ─── -->
-  <section class="section" id="contact">
+  <section class="section" id="processes">
+  <div class="container">
+    <p class="eyebrow">Process expertise</p>
+    <h2 class="sec-title">From transaction to <em>business insight.</em></h2>
+    <p class="executive-intro">Explore typical NetSuite process flows and the controls that support them.</p>
+    <div class="process-grid">
+      <details class="process-card" open><summary>01 / Procure to Pay</summary><ol><li>Purchase requisition</li><li>Purchase order &amp; approval</li><li>Item receipt</li><li>Vendor bill</li><li>Vendor payment</li></ol><p>Controls: approvals, matching, tax and reconciliation.</p></details>
+      <details class="process-card"><summary>02 / Order to Cash</summary><ol><li>Sales order</li><li>Item fulfillment</li><li>Customer invoice</li><li>Payment &amp; reconciliation</li></ol><p>Controls: inventory availability, billing and receivables.</p></details>
+      <details class="process-card"><summary>03 / Record to Report</summary><ol><li>Journal entries</li><li>Account reconciliation</li><li>Period close</li><li>Financial statements</li></ol><p>Controls: role permissions, review and reporting.</p></details>
+    </div>
+    <p class="eyebrow project-kicker">Selected work areas</p>
+    <h2 class="sec-title">Practical ERP <em>solutions.</em></h2>
+    <div class="process-grid">
+      <article class="process-card"><h3>Finance &amp; compliance</h3><p>Tax configuration, AP/AR reconciliation, financial reporting and period-close support.</p></article>
+      <article class="process-card"><h3>Workflow &amp; governance</h3><p>Approval workflows, role permissions, custom records and business-user support.</p></article>
+      <article class="process-card"><h3>Connected operations</h3><p>Inventory, sales and procurement configuration alongside CRM and commerce integrations.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section" id="contact">
     <div class="container">
       <div class="contact-split">
         <div class="contact-left reveal">
@@ -626,5 +656,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="executive.js"></script>
 </body>
 </html>
