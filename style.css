@@ -1,6 +1,6 @@
 /* ============================================================
    NAVEEN RAGIPINDI — PORTFOLIO
-   THEME: Violet & Electric Blue — Premium Dark
+   THEME: Executive Ivory & Navy
    style.css
    ============================================================ */
 
@@ -8,45 +8,45 @@
 
 :root {
   /* ── CORE BACKGROUNDS ── */
-  --bg:       #07050f;        /* Deep void black-violet */
-  --bg2:      #0d0a1e;        /* Rich dark violet */
-  --bg3:      #120f27;        /* Card surface */
-  --bg4:      #1a1535;        /* Elevated card */
-  --bg5:      #221d42;        /* Hover surface */
+  --bg:       #f8f6f0;        /* Deep void black-violet */
+  --bg2:      #f0ede5;        /* Rich dark violet */
+  --bg3:      #ffffff;        /* Card surface */
+  --bg4:      #f5f2ea;        /* Elevated card */
+  --bg5:      #eae5d9;        /* Hover surface */
 
   /* ── ACCENT PALETTE ── */
-  --violet:     #7c3aed;      /* Primary violet */
-  --violet-lt:  #a78bfa;      /* Light violet */
-  --violet-glow:rgba(124,58,237,0.35);
-  --electric:   #2563eb;      /* Electric blue */
-  --electric-lt:#60a5fa;      /* Light electric blue */
-  --electric-glow:rgba(37,99,235,0.3);
-  --cyan:       #06b6d4;      /* Accent cyan */
-  --cyan-lt:    #67e8f9;      /* Light cyan */
-  --neon:       #818cf8;      /* Neon indigo for highlights */
-  --neon-glow:  rgba(129,140,248,0.4);
+  --violet:     #806025;      /* Primary violet */
+  --violet-lt:  #78571e;      /* Light violet */
+  --violet-glow:rgba(128,96,37,0.35);
+  --electric:   #20364d;      /* Electric blue */
+  --electric-lt:#20364d;      /* Light electric blue */
+  --electric-glow:rgba(32,54,77,0.3);
+  --cyan:       #27674e;      /* Accent cyan */
+  --cyan-lt:    #27674e;      /* Light cyan */
+  --neon:       #806025;      /* Neon indigo for highlights */
+  --neon-glow:  rgba(128,96,37,0.4);
 
   /* ── TEXT ── */
-  --text:     #f0eeff;        /* Primary — violet-white */
-  --muted:    #9b92c8;        /* Secondary muted violet */
-  --muted2:   #5c5490;        /* Dim muted */
+  --text:     #172c40;        /* Primary — violet-white */
+  --muted:    #4e5c68;        /* Secondary muted violet */
+  --muted2:   #626b72;        /* Dim muted */
 
   /* ── BORDERS ── */
-  --border:   rgba(124,58,237,0.18);
-  --border2:  rgba(124,58,237,0.32);
-  --border3:  rgba(96,165,250,0.25);
+  --border:   rgba(128,96,37,0.18);
+  --border2:  rgba(128,96,37,0.32);
+  --border3:  rgba(32,54,77,0.25);
 
   /* ── GRADIENTS ── */
   --grad-primary: linear-gradient(135deg, var(--violet) 0%, var(--electric) 100%);
-  --grad-text:    linear-gradient(135deg, #a78bfa 0%, #60a5fa 50%, #67e8f9 100%);
-  --grad-glow:    radial-gradient(ellipse at 50% 0%, rgba(124,58,237,0.25) 0%, rgba(37,99,235,0.12) 40%, transparent 70%);
+  --grad-text:    linear-gradient(135deg, #78571e 0%, #20364d 50%, #27674e 100%);
+  --grad-glow:    radial-gradient(ellipse at 50% 0%, rgba(128,96,37,0.25) 0%, rgba(32,54,77,0.12) 40%, transparent 70%);
 
   /* ── SHADOWS ── */
-  --shadow-sm:  0 1px 4px rgba(0,0,0,0.6);
-  --shadow-md:  0 4px 20px rgba(0,0,0,0.5), 0 0 0 1px var(--border);
-  --shadow-lg:  0 12px 40px rgba(0,0,0,0.6), 0 0 0 1px var(--border2);
-  --shadow-violet: 0 0 24px var(--violet-glow), 0 4px 16px rgba(0,0,0,0.5);
-  --shadow-electric: 0 0 24px var(--electric-glow), 0 4px 16px rgba(0,0,0,0.5);
+  --shadow-sm:  0 1px 4px rgba(23,44,64,0.08);
+  --shadow-md:  0 4px 20px rgba(23,44,64,0.08), 0 0 0 1px var(--border);
+  --shadow-lg:  0 12px 40px rgba(23,44,64,0.08), 0 0 0 1px var(--border2);
+  --shadow-violet: 0 0 24px var(--violet-glow), 0 4px 16px rgba(23,44,64,0.08);
+  --shadow-electric: 0 0 24px var(--electric-glow), 0 4px 16px rgba(23,44,64,0.08);
   --shadow-neon: 0 0 12px var(--neon-glow);
 
   --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -115,7 +115,7 @@ button { cursor: pointer; font-family: var(--font); }
    ============================================================ */
 .nav-wrap {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  background: rgba(7,5,15,0.75);
+  background: rgba(248,246,240,0.75);
   backdrop-filter: blur(20px) saturate(1.8);
   -webkit-backdrop-filter: blur(20px) saturate(1.8);
   border-bottom: 1px solid var(--border);
@@ -123,9 +123,9 @@ button { cursor: pointer; font-family: var(--font); }
 }
 /* Neon border on scroll — toggled by JS via .nav-scrolled class */
 .nav-wrap.nav-scrolled {
-  background: rgba(7,5,15,0.92);
+  background: rgba(248,246,240,0.92);
   border-bottom-color: var(--border2);
-  box-shadow: 0 1px 0 0 rgba(124,58,237,0.4), 0 4px 24px rgba(0,0,0,0.5);
+  box-shadow: 0 1px 0 0 rgba(128,96,37,0.4), 0 4px 24px rgba(23,44,64,0.08);
 }
 
 .nav-inner {
@@ -173,15 +173,15 @@ button { cursor: pointer; font-family: var(--font); }
   transition: width 0.3s ease;
   box-shadow: 0 0 6px var(--violet-glow);
 }
-.nav-links a:hover { color: var(--violet-lt); background: rgba(124,58,237,0.08); }
+.nav-links a:hover { color: var(--violet-lt); background: rgba(128,96,37,0.08); }
 .nav-links a:hover::after { width: 60%; }
 
 /* Active = pill */
 .nav-links a.active {
   color: var(--violet-lt);
-  background: rgba(124,58,237,0.15);
+  background: rgba(128,96,37,0.15);
   font-weight: 500;
-  box-shadow: inset 0 0 0 1px rgba(124,58,237,0.35), var(--shadow-neon);
+  box-shadow: inset 0 0 0 1px rgba(128,96,37,0.35), var(--shadow-neon);
 }
 .nav-links a.active::after { width: 0; }
 
@@ -208,7 +208,7 @@ button { cursor: pointer; font-family: var(--font); }
   display: inline-flex; align-items: center;
   font-size: 13.5px; font-weight: 400;
   padding: 9px 20px;
-  background: rgba(124,58,237,0.07);
+  background: rgba(128,96,37,0.07);
   color: var(--muted);
   border: 1px solid var(--border2);
   border-radius: var(--radius-sm); cursor: pointer;
@@ -217,7 +217,7 @@ button { cursor: pointer; font-family: var(--font); }
 }
 .btn-ghost:hover {
   color: var(--violet-lt); border-color: var(--violet);
-  background: rgba(124,58,237,0.12);
+  background: rgba(128,96,37,0.12);
   transform: translateY(-1px);
   box-shadow: var(--shadow-neon);
 }
@@ -247,7 +247,7 @@ button { cursor: pointer; font-family: var(--font); }
 .nav-mobile-menu {
   display: none; flex-direction: column;
   border-top: 1px solid var(--border);
-  background: rgba(13,10,30,0.97);
+  background: rgba(240,237,229,0.97);
   backdrop-filter: blur(20px);
   padding: 12px 0;
 }
@@ -258,7 +258,7 @@ button { cursor: pointer; font-family: var(--font); }
   transition: color var(--transition), background var(--transition);
 }
 .mob-link:last-child { border-bottom: none; }
-.mob-link:hover { color: var(--violet-lt); background: rgba(124,58,237,0.08); }
+.mob-link:hover { color: var(--violet-lt); background: rgba(128,96,37,0.08); }
 
 /* ============================================================
    HERO
@@ -283,7 +283,7 @@ button { cursor: pointer; font-family: var(--font); }
   content: '';
   position: absolute; bottom: 10%; left: 20%;
   width: 400px; height: 400px;
-  background: radial-gradient(circle, rgba(37,99,235,0.1) 0%, transparent 65%);
+  background: radial-gradient(circle, rgba(32,54,77,0.1) 0%, transparent 65%);
   pointer-events: none;
 }
 
@@ -291,10 +291,10 @@ button { cursor: pointer; font-family: var(--font); }
   display: inline-flex; align-items: center; gap: 7px;
   font-size: 11.5px; font-weight: 500; letter-spacing: 0.05em;
   color: var(--cyan-lt); text-transform: uppercase;
-  background: rgba(6,182,212,0.08);
-  border: 1px solid rgba(6,182,212,0.28);
+  background: rgba(39,103,78,0.08);
+  border: 1px solid rgba(39,103,78,0.28);
   border-radius: 40px; padding: 5px 16px; margin-bottom: 28px;
-  box-shadow: 0 0 12px rgba(6,182,212,0.12);
+  box-shadow: 0 0 12px rgba(39,103,78,0.12);
 }
 .hero-available::before { content: '●'; font-size: 7px; animation: pulse-dot 2s ease-in-out infinite; }
 
@@ -310,7 +310,7 @@ button { cursor: pointer; font-family: var(--font); }
   background: var(--grad-text);
   -webkit-background-clip: text; -webkit-text-fill-color: transparent;
   background-clip: text;
-  filter: drop-shadow(0 0 30px rgba(124,58,237,0.3));
+  filter: drop-shadow(0 0 30px rgba(128,96,37,0.3));
 }
 
 .hero-role {
@@ -353,17 +353,17 @@ button { cursor: pointer; font-family: var(--font); }
 }
 .hcard {
   display: inline-flex; align-items: center; gap: 12px;
-  background: rgba(18,15,39,0.9);
+  background: rgba(255,255,255,0.9);
   border: 1px solid var(--border2);
   border-radius: var(--radius);
   padding: 12px 18px; font-size: 13px;
-  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(167,139,250,0.08);
+  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(128,96,37,0.08);
   backdrop-filter: blur(12px);
   transition: box-shadow var(--transition), transform var(--transition), border-color var(--transition);
 }
 .hcard:hover {
   box-shadow: var(--shadow-violet);
-  border-color: rgba(124,58,237,0.5);
+  border-color: rgba(128,96,37,0.5);
   transform: translateY(-3px);
 }
 .hcard-icon { font-size: 20px; flex-shrink: 0; }
@@ -383,7 +383,7 @@ button { cursor: pointer; font-family: var(--font); }
   width: 100%; overflow: hidden; margin-top: 40px;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  background: rgba(13,10,30,0.8);
+  background: rgba(240,237,229,0.8);
   padding: 12px 0;
 }
 .ticker {
@@ -398,7 +398,7 @@ button { cursor: pointer; font-family: var(--font); }
 
 .tag-ticker-wrap {
   width: 100%; overflow: hidden;
-  background: rgba(124,58,237,0.04);
+  background: rgba(128,96,37,0.04);
   padding: 10px 0;
   border-bottom: 1px solid var(--border);
 }
@@ -452,7 +452,7 @@ button { cursor: pointer; font-family: var(--font); }
   transition: transform 0.4s ease;
 }
 .cs-item:hover::before { transform: scaleX(1); }
-.cs-item:hover { background: rgba(124,58,237,0.05); }
+.cs-item:hover { background: rgba(128,96,37,0.05); }
 .cs-item:last-child { border-right: none; }
 
 .cs-num, .cs-plus, .cs-text {
@@ -540,8 +540,8 @@ button { cursor: pointer; font-family: var(--font); }
 }
 .acard-icon {
   width: 38px; height: 38px;
-  background: rgba(124,58,237,0.12);
-  border: 1px solid rgba(124,58,237,0.3);
+  background: rgba(128,96,37,0.12);
+  border: 1px solid rgba(128,96,37,0.3);
   border-radius: var(--radius-sm);
   display: flex; align-items: center; justify-content: center;
   font-size: 17px; flex-shrink: 0;
@@ -586,20 +586,20 @@ button { cursor: pointer; font-family: var(--font); }
 .pill {
   font-size: 12px; font-weight: 400;
   padding: 5px 13px;
-  background: rgba(124,58,237,0.06);
+  background: rgba(128,96,37,0.06);
   border: 1px solid var(--border);
   border-radius: 40px; color: var(--muted);
   transition: all var(--transition);
 }
-.pill:hover { color: var(--violet-lt); border-color: var(--violet); background: rgba(124,58,237,0.14); }
+.pill:hover { color: var(--violet-lt); border-color: var(--violet); background: rgba(128,96,37,0.14); }
 .pill-accent {
-  background: rgba(124,58,237,0.14);
-  border-color: rgba(124,58,237,0.4);
+  background: rgba(128,96,37,0.14);
+  border-color: rgba(128,96,37,0.4);
   color: var(--violet-lt);
 }
 .pill-teal {
-  background: rgba(96,165,250,0.1);
-  border-color: rgba(96,165,250,0.35);
+  background: rgba(32,54,77,0.1);
+  border-color: rgba(32,54,77,0.35);
   color: var(--electric-lt);
 }
 
@@ -641,14 +641,14 @@ button { cursor: pointer; font-family: var(--font); }
   border-radius: 40px; white-space: nowrap;
 }
 .level-high {
-  background: rgba(124,58,237,0.15);
+  background: rgba(128,96,37,0.15);
   color: var(--violet-lt);
-  border: 1px solid rgba(124,58,237,0.35);
+  border: 1px solid rgba(128,96,37,0.35);
 }
 .level-mid  {
-  background: rgba(96,165,250,0.12);
+  background: rgba(32,54,77,0.12);
   color: var(--electric-lt);
-  border: 1px solid rgba(96,165,250,0.3);
+  border: 1px solid rgba(32,54,77,0.3);
 }
 .level-low  {
   background: rgba(155,146,200,0.08);
@@ -680,7 +680,7 @@ button { cursor: pointer; font-family: var(--font); }
 .tl-dot-active {
   background: var(--violet);
   border-color: var(--violet-lt);
-  box-shadow: 0 0 0 4px rgba(124,58,237,0.2), 0 0 12px var(--violet-glow);
+  box-shadow: 0 0 0 4px rgba(128,96,37,0.2), 0 0 12px var(--violet-glow);
 }
 
 .tl-card {
@@ -718,13 +718,13 @@ button { cursor: pointer; font-family: var(--font); }
 .badge-current {
   font-size: 11px; font-weight: 500;
   color: var(--cyan-lt);
-  background: rgba(6,182,212,0.1);
-  border: 1px solid rgba(6,182,212,0.3);
+  background: rgba(39,103,78,0.1);
+  border: 1px solid rgba(39,103,78,0.3);
   border-radius: 40px; padding: 4px 11px; letter-spacing: 0.04em;
 }
 .badge-period {
   font-size: 11.5px; color: var(--muted);
-  background: rgba(124,58,237,0.08);
+  background: rgba(128,96,37,0.08);
   border: 1px solid var(--border2);
   border-radius: 40px; padding: 4px 11px;
 }
@@ -807,8 +807,8 @@ button { cursor: pointer; font-family: var(--font); }
 
 .cert-icon {
   width: 44px; height: 44px;
-  background: rgba(124,58,237,0.14);
-  border: 1px solid rgba(124,58,237,0.35);
+  background: rgba(128,96,37,0.14);
+  border: 1px solid rgba(128,96,37,0.35);
   border-radius: var(--radius-sm);
   display: flex; align-items: center; justify-content: center;
   font-size: 19px; flex-shrink: 0;
@@ -907,7 +907,7 @@ button { cursor: pointer; font-family: var(--font); }
 .form-group select:focus,
 .form-group textarea:focus {
   border-color: var(--violet);
-  box-shadow: 0 0 0 3px rgba(124,58,237,0.2);
+  box-shadow: 0 0 0 3px rgba(128,96,37,0.2);
 }
 .form-group input::placeholder,
 .form-group textarea::placeholder { color: var(--muted2); }
