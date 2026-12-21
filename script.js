@@ -103,49 +103,30 @@ document.body.prepend(progressBar);
   io.observe(strip);
 })();
 
-/* Contact form: HTTPS submission to configured Formspree endpoint. */
-async function handleFormSubmit(e) {
+/* ── CONTACT FORM (mailto fallback) ── */
+function handleFormSubmit(e) {
   e.preventDefault();
-  const form = e.currentTarget;
-  const status = document.getElementById('formStatus');
-  const button = form.querySelector('button[type="submit"]');
-  if (button.disabled || !form.reportValidity()) return;
-  const endpoint = form.dataset.endpoint;
-  if (!/^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/.test(endpoint)) {
-    status.textContent = 'Online enquiries are not yet enabled. Please use the Email Me link.';
-    return;
-  }
-  const data = new FormData(form);
-  for (const key of ['name', 'email', 'message']) {
-    if (!String(data.get(key) || '').trim()) {
-      status.textContent = 'Please complete all required fields.';
-      return;
-    }
-  }
-  button.disabled = true;
-  status.textContent = 'Sending your enquiry…';
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 20000);
-  try {
-    const response = await fetch(endpoint, {
-      method: 'POST',
-      body: data,
-      headers: { Accept: 'application/json' },
-      credentials: 'omit',
-      redirect: 'error',
-      signal: controller.signal
-    });
-    if (!response.ok) throw new Error('Submission failed');
-    form.reset();
-    status.textContent = '';
-    form.classList.add('hidden');
-    document.getElementById('formSuccess').classList.add('show');
-  } catch {
-    status.textContent = 'We could not confirm delivery. Please try again or use the Email Me link.';
-  } finally {
-    clearTimeout(timeout);
-    button.disabled = false;
-  }
+
+  const name    = document.getElementById('fname').value.trim();
+  const company = document.getElementById('fcompany').value.trim();
+  const email   = document.getElementById('femail').value.trim();
+  const service = document.getElementById('fservice').value;
+  const msg     = document.getElementById('fmsg').value.trim();
+
+  const subject = encodeURIComponent('NetSuite Project Brief — ' + service);
+  const body = encodeURIComponent(
+    'Name: ' + name + '\n' +
+    (company ? 'Company: ' + company + '\n' : '') +
+    'Email: ' + email + '\n' +
+    'Service: ' + service + '\n\n' +
+    'Project Description:\n' + msg
+  );
+
+  window.location.href =
+    'mailto:naveen.netsuite01@gmail.com?subject=' + subject + '&body=' + body;
+
+  document.getElementById('contactForm').classList.add('hidden');
+  document.getElementById('formSuccess').classList.add('show');
 }
 
 /* ── SMOOTH ANCHOR SCROLL (offset for fixed nav) ── */
