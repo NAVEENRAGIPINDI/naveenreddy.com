@@ -536,24 +536,24 @@
         <div class="contact-right reveal">
           <h3 class="form-title">Send a Message</h3>
           <p class="form-sub">Fill in the details below and I'll reply with a clear plan within 24 hours.</p>
-          <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+          <form class="contact-form" id="contactForm" data-endpoint="" onsubmit="handleFormSubmit(event)">
             <div class="form-row">
               <div class="form-group">
                 <label for="fname">Your Name *</label>
-                <input type="text" id="fname" placeholder="Full name" required />
+                <input type="text" id="fname" name="name" maxlength="120" autocomplete="name" placeholder="Full name" required />
               </div>
               <div class="form-group">
                 <label for="fcompany">Company</label>
-                <input type="text" id="fcompany" placeholder="Company name" />
+                <input type="text" id="fcompany" name="company" maxlength="160" autocomplete="organization" placeholder="Company name" />
               </div>
             </div>
             <div class="form-group">
               <label for="femail">Email Address *</label>
-              <input type="email" id="femail" placeholder="your@email.com" required />
+              <input type="email" id="femail" name="email" maxlength="254" autocomplete="email" placeholder="your@email.com" required />
             </div>
             <div class="form-group">
               <label for="fservice">Service Required *</label>
-              <select id="fservice" required>
+              <select id="fservice" name="service" required>
                 <option value="" disabled selected>Select a service...</option>
                 <option>NetSuite Support</option>
                 <option>NetSuite Implementation</option>
@@ -567,12 +567,15 @@
             </div>
             <div class="form-group">
               <label for="fmsg">Project Description *</label>
-              <textarea id="fmsg" rows="4" placeholder="Tell me about your project..." required></textarea>
+              <textarea id="fmsg" name="message" maxlength="4000" rows="4" placeholder="Tell me about your project..." required></textarea>
             </div>
+            <div hidden aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
+            <p class="form-note">Your details will be processed by our form service to respond to your enquiry. Please do not include passwords or confidential ERP data.</p>
+            <p id="formStatus" role="status" aria-live="polite"></p>
             <button type="submit" class="btn-primary btn-submit">Send My Project Brief →</button>
             <p class="form-note">Reply within 24 hours</p>
           </form>
-          <div class="form-success" id="formSuccess">
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite">
             <div class="success-icon">✅</div>
             <div class="success-title">Message sent!</div>
             <div class="success-sub">I'll get back to you within 24 hours.</div>
