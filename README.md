@@ -65,27 +65,15 @@ https://YOUR-USERNAME.github.io/naveen-portfolio/
 
 ---
 
-## 📬 Contact Form
+## Contact form setup
 
-The form uses a `mailto:` link — clicking "Send My Project Brief" opens the user's default email client pre-filled with the form data. No backend needed.
+The contact form submits to Formspree over HTTPS. Before merging this branch:
+1. Create a form at https://formspree.io/ and verify your recipient email.
+2. Copy its public endpoint (https://formspree.io/f/YOUR_FORM_ID) into the data-endpoint attribute of contactForm in index.html. Do not put private credentials in this public repository.
+3. Enable available spam filtering and server-side validation in Formspree. The form includes a _gotcha honeypot, which is not a complete spam defense.
+4. Review Formspree privacy and retention settings. Test a valid enquiry, invalid fields, network failure and receipt in your inbox before deployment.
+5. Merge the branch and verify the live GitHub Pages site uses HTTPS.
 
-To switch to a proper form backend (e.g. Formspree), replace the `handleFormSubmit` function in `script.js`:
-
-```js
-// Formspree example
-async function handleFormSubmit(e) {
-  e.preventDefault();
-  const form = e.target;
-  const data = new FormData(form);
-  await fetch('https://formspree.io/f/YOUR_FORM_ID', {
-    method: 'POST', body: data,
-    headers: { 'Accept': 'application/json' }
-  });
-  form.classList.add('hidden');
-  document.getElementById('formSuccess').classList.add('show');
-}
-```
-
----
+Until configured, the form displays an unavailable message and directs visitors to the existing email link. Success is shown only after an HTTP success response, not confirmation of inbox delivery.
 
 © 2026 Naveen Ragipindi
