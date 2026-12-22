@@ -122,9 +122,3 @@ textarea {resize:vertical}
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after {animation:none!important;scroll-behavior:auto!important;transition:none!important}
 }
-
-/* NetSuite-themed banner image: Wild Tech, Netsuite-banner.jpg */
-:root {--netsuite-theme:url(https://wild-tech.com/wp-content/uploads/2026/02/Netsuite-banner.jpg)}
-.intro {position:relative;isolation:isolate}
-.intro::before {content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--netsuite-theme) center/cover no-repeat;opacity:.16;mask-image:linear-gradient(to right,transparent,#000 35%,#000 75%,transparent)}
-#work {background-image:linear-gradient(rgba(15,38,62,.84),rgba(15,38,62,.91)),var(--netsuite-theme);background-size:cover;background-position:center}
