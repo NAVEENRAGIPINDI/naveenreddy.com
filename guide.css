@@ -70,3 +70,15 @@ body:has(#guide-launch:not([hidden])) footer {padding-bottom:90px}
 }
 @media(prefers-reduced-motion:reduce) {#guide[open] {animation:none!important}}
 @media print {#guide,#guide-launch {display:none!important}}
+
+#guide-note label {display:inline-flex;align-items:center;gap:7px;color:var(--ink);font-size:13px;font-weight:600;cursor:pointer}
+#guide-online {width:16px;height:16px;accent-color:#8a6224;cursor:pointer}
+#guide-privacy {font-size:12px;line-height:1.4;margin:4px 0 0}
+.guide-source {display:block;color:var(--gold);font-weight:700;letter-spacing:.09em;text-transform:uppercase;font-size:11px;margin-bottom:7px}
+.guide-answer .guide-notice {font-size:13px;color:var(--body);margin-bottom:7px}
+.guide-answer p {white-space:pre-line;overflow-wrap:anywhere}
+.guide-pending {padding:18px 0;color:var(--gold);font-weight:600}
+#guide-topics[hidden] {display:none}
+#guide-form button:disabled {opacity:.45;cursor:progress}
+@media(max-width:390px) {#guide-title {font-size:18px}.guide-monogram {display:none}}
+@media(max-height:460px) {.guide-monogram,.guide-bar p {display:none}#guide-privacy {line-height:1.15}}
