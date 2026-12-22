@@ -43,3 +43,7 @@ body {background:var(--bg);color:var(--text)}
 @media(max-width:1150px){.nav-links,.nav-cta{display:none}.nav-hamburger{display:flex}.nav-site-name{margin-right:auto}}
 @media(max-width:700px){.process-grid{grid-template-columns:1fr}.hero{padding-top:calc(var(--nav-h) + 42px)}.hero-stat{flex:0 0 50%}.hero-stat:nth-child(3){border-left:0}.section{padding-block:54px}.nav-inner{padding-inline:16px}.nav-site-name{font-size:13px}.theme-toggle{font-size:11px}.hero-name{font-size:clamp(42px,11vw,65px)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Keep all mobile navigation links reachable on short screens. */
+@media (max-width:1150px) { .nav-mobile-menu.open { max-height:calc(100vh - var(--nav-h)); overflow-y:auto; overscroll-behavior:contain; } }
+@media (min-width:1151px) { .nav-mobile-menu.open { display:none; } }
