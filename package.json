@@ -1,0 +1,12 @@
+{
+  "name": "naveen-portfolio-assistant",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/portfolio-assistant.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.24.0",
+    "@netlify/blobs": "11.1.15"
+  }
+}
