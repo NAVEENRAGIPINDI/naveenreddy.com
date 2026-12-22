@@ -22,8 +22,8 @@
   <script defer src="script.js?v=executive2"></script>
   <script defer src="executive.js?v=executive2"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://naveenragipindi.github.io/naveenreddy.com/","mainEntity":{"@type":"Person","name":"Naveen Ragipindi","jobTitle":"NetSuite Functional Consultant & Administrator","url":"https://naveenragipindi.github.io/naveenreddy.com/","sameAs":["https://www.linkedin.com/in/ragipindi-naveen-767b17271"],"knowsAbout":["Oracle NetSuite","SuiteFlow","SuiteAnalytics","SuiteBuilder","OneWorld","Inventory management"]}}</script>
-  <link rel="stylesheet" href="guide.css?v=1">
-  <script type="module" src="guide.js?v=1"></script>
+  <link rel="stylesheet" href="guide.css?v=2">
+  <script type="module" src="guide.js?v=2"></script>
 </head>
 <body>
 <a href="#hero" class="skip">Skip to content</a>
@@ -244,24 +244,27 @@
   <div class="guide-shell">
     <div class="guide-bar">
       <span class="guide-monogram" aria-hidden="true">NR</span>
-      <div><h2 id="guide-title">Portfolio guide</h2><p>Naveen Ragipindi</p></div>
+      <div><h2 id="guide-title">Portfolio assistant</h2><p>Naveen Ragipindi</p></div>
       <button type="button" id="guide-reset" aria-label="Clear conversation" title="Clear conversation"><svg class="icon reset" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg></button>
       <button type="button" id="guide-close" aria-label="Close guide" autofocus><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
     </div>
     <div class="guide-body" tabindex="0" aria-label="Browse answers" role="region">
       <div id="guide-intro">
         <h3>What would you like to know?</h3>
-        <p>Explore Naveen’s NetSuite experience or find the right section of his portfolio.</p>
+        <p>Try “How has Naveen used OneWorld?” or pick a topic for an instant answer.</p>
       </div>
       <div id="guide-log" role="log" aria-label="Conversation" aria-relevant="additions"></div>
       <div id="guide-topics" role="group" aria-label="Suggested questions"></div>
     </div>
     <div class="guide-compose">
       <form id="guide-form" method="dialog">
-        <input id="guide-input" type="text" maxlength="220" placeholder="Ask about Naveen…" aria-label="Question about Naveen" autocomplete="off" required>
+        <input id="guide-input" aria-describedby="guide-privacy" type="text" maxlength="220" placeholder="Ask about Naveen…" aria-label="Question about Naveen" autocomplete="off" required>
         <button type="submit" aria-label="Ask question"><svg class="icon send" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button>
       </form>
-      <p id="guide-note">Answers come from this portfolio. Questions stay in this tab.</p>
+      <div id="guide-note">
+        <label><input id="guide-online" type="checkbox" checked autocomplete="off"> Ask Claude when I type</label>
+        <p id="guide-privacy">Claude via Netlify receives your question and up to two earlier questions. Skip sensitive details.</p>
+      </div>
     </div>
   </div>
 </dialog>
