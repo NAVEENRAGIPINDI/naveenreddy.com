@@ -122,3 +122,9 @@ textarea {resize:vertical}
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after {animation:none!important;scroll-behavior:auto!important;transition:none!important}
 }
+
+/* Sample NetSuite dashboard image: Oracle NetSuite SuiteAnalytics. */
+:root {--netsuite-dashboard:url(https://www.netsuite.com/portal/assets/img/products-redwood/business-intelligence/thmb-1180-reporting-dashboard.jpg)}
+.intro {position:relative;isolation:isolate}
+.intro::before {content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--netsuite-dashboard) center/cover no-repeat;opacity:.1;mask-image:linear-gradient(to right,transparent,#000 35%,#000 75%,transparent)}
+#work {background-image:linear-gradient(rgba(15,38,62,.91),rgba(15,38,62,.94)),var(--netsuite-dashboard);background-size:cover;background-position:center top}
